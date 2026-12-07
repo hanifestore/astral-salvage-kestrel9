@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![Rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/hanifestore/astral-salvage-kestrel9/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![Reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/hanifestore/astral-salvage-kestrel9/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+
 # ASTRAL SALVAGE: Kestrel-9
 
 Entry for the make.fun bounty **“Make the best space exploration game”** ($175, ends Mon 7 Dec 2026, 12:00 UTC / 19:00 WIB). Top 50 share $175; 1st $35.
